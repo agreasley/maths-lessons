@@ -228,7 +228,7 @@ Syllabus alignment, from the supplied program: analyse stationary points by test
 - **What?** We are learning to use the first derivative to identify increasing, decreasing and stationary behaviour and classify stationary points.
 - **Why?** AI training uses the sign of a derivative to decide whether increasing or decreasing a model parameter will reduce prediction error.
 - **Prior learning:** From Year 11: interpreting derivative signs, finding stationary points and determining increasing and decreasing intervals.
-- **Success criterion:** I can use a first-derivative sign table to justify where a function increases or decreases and classify its stationary points.
+- **Success criterion:** I can use a first-derivative table with calculated values to justify where a function increases or decreases and classify its stationary points.
 
 ### Sequence and pacing
 
@@ -272,7 +272,13 @@ All new dynamic mathematical labels use the existing VectorDiagramMath native SV
 | 1.19 | y'=(x−1)(x+2)²(5x+1). Horizontal inflection (−2,0), local maximum (−1/5,26244/3125), local minimum (1,0). y-intercept 8. |
 | 1.20 | y=x³−(9/2)x²+6x; use y(0)=0, y(2)=2 and y'(2)=0. |
 
-Do not call 1/x decreasing across its disconnected domain; justify each interval separately. Distinguish a stationary point from an interval on which the function is constant. For 1.18, the function is strictly decreasing on (−2,2), even though y'=0 at one interior point; the regions where y'<0 exclude that point. Values of local extrema are y-values. All test values in a first-derivative sign table must lie within the neighbouring intervals separated by all zeros/discontinuities of the derivative.
+Do not call 1/x decreasing across its disconnected domain; justify each interval separately. Distinguish a stationary point from an interval on which the function is constant. For 1.18, the function is strictly decreasing on (−2,2), even though y'=0 at one interior point; the regions where y'<0 exclude that point. Values of local extrema are y-values. All test values in a first-derivative table must lie within the neighbouring intervals separated by all zeros/discontinuities of the derivative. Students must state the chosen x-values and the calculated derivative values; + or − alone is not sufficient. The four-row sign table on slide 11 is a classification summary. Model the numerical evidence in OneNote, then interpret its signs.
+
+| Example | Chosen x-values (including stationary values) | Calculated derivative values in the same order |
+| --- | --- | --- |
+| 1.17 | −5, −4, 0, 2, 3 | 21, 0, −24, 0, 21 |
+| 1.18 | −3, −2, −1, 0, 1, 2, 3 | 675, 0, −45, 0, −45, 0, 675 |
+| 1.19 | −3, −2, −1, −1/5, 0, 1, 2 | 56, 0, 8, 0, −4, 0, 176 |
 
 For Example 1.15, briefly name the change in bending at a non-horizontal inflection without introducing the second-derivative test. The first-derivative classification patterns apply to the smooth curves under study; change of concavity remains the definition of inflection. Corners, endpoints and global extrema are considered later.
 

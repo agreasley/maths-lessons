@@ -66,13 +66,14 @@
     window.Reveal.on('fragmentshown',update);window.Reveal.on('fragmenthidden',update);window.Reveal.on('slidechanged',update);update();
   }
   function concavity(svg){
-    const sx=x=>280+100*x,sy=y=>185-32*y,f=x=>x*x*x;
+    const sx=x=>280+100*x,sy=y=>185-32*y,f=x=>x*x*x+x;
     let out=line(50,sy(0),510,sy(0))+line(sx(0),350,sx(0),20);
     out+=label(532,sy(0),'x',C.ink,24)+label(sx(0)+19,17,'y',C.ink,24);
     for(const x of [-1,1])out+=line(sx(x),sy(0)-4,sx(x),sy(0)+4)+text(sx(x),sy(0)+25,x);
     for(const y of [-4,-2,2,4])out+=line(sx(0)-4,sy(y),sx(0)+4,sy(y))+text(sx(0)-16,sy(y)+6,y,C.muted,19,'end');
     out+=text(sx(0)-14,sy(0)+25,0);
-    out+=curve(path(f,-1.65,0,sx,sy),C.blue,4)+curve(path(f,0,1.65,sx,sy),C.teal,4);
+    out+=curve(path(f,-1.45,0,sx,sy),C.blue,4)+curve(path(f,0,1.45,sx,sy),C.teal,4);
+    out+=line(sx(-.65),sy(-.65),sx(.65),sy(.65),C.orange,3.5);
     out+=`<circle cx="${sx(0)}" cy="${sy(0)}" r="5" fill="${C.orange}"/>`;
     out+=line(sx(0)-7,sy(0)-7,210,100,C.orange,1.5)+text(150,80,'Point of inflection',C.orange,21);
     out+=text(145,350,'Concave down',C.blue,22)+text(445,30,'Concave up',C.teal,22);

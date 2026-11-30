@@ -215,3 +215,16 @@
 .reveal .gac4-summary .gac4-meaning{font-size:29px;font-weight:700;margin:20px 0}
 .reveal .gac4-summary h3{font-size:30px}
 .reveal .gac4-summary+.gac4-takeaway{font-size:26px;margin:25px 0}
+
+/* The inflection test: candidates, numerical evidence, then confirmation. */
+.reveal .gac4-process-layout{display:grid;grid-template-columns:1.15fr 1fr;gap:55px;align-items:start;margin:28px 0 20px}
+.reveal .gac4-process-steps{margin:0 0 0 1.1em;padding:0;font-size:27px;line-height:1.35}
+.reveal .gac4-process-steps li{padding-left:8px;margin:0 0 25px}
+.reveal .gac4-process-steps strong{color:var(--teal)}
+.reveal .gac4-process-steps p{font-size:26px;line-height:1.35;margin:9px 0 0}
+.reveal .gac4-process-example h3{font-size:28px;color:var(--teal);margin:0 0 20px}
+.reveal .gac4-process-example>p{font-size:26px;line-height:1.4;margin:15px 0}
+.reveal .gac4-process-example .gac4-table th,.reveal .gac4-process-example .gac4-table td{font-size:25px;padding:18px 8px}
+.reveal .gac4-process-example .gac4-table th:first-child{width:30%;font-size:23px}
+.reveal .gac4-process-conclusion{color:var(--teal)}
+.reveal .gac4-process-coordinate{font-size:25px;margin:18px 0}

@@ -340,13 +340,13 @@ Syllabus alignment is grounded in the supplied program p. 21 and booklet pp. 27,
 | Slides | Focus | Minutes |
 | --- | --- | --- |
 | 1–2 | Cover, opening and AI connection | 3 |
-| 3–6 | Changing gradients, explicit concavity diagram; Examples 1.21–1.23 | 16 |
-| 7–9 | Second-derivative test; Examples 1.24–1.25 | 10 |
-| 10 | Hinge and response | 3 |
-| 11–12 | Examples 1.26–1.27 | 14 |
-| 13–14 | Success criterion and homework | 4 |
+| 3–7 | Changing gradients, concavity diagram and inflection process; Examples 1.21–1.23 | 16 |
+| 8–10 | Second-derivative test; Examples 1.24–1.25 | 10 |
+| 11 | Hinge and response | 3 |
+| 12–13 | Examples 1.26–1.27 | 14 |
+| 14–15 | Success criterion and homework | 4 |
 
-There are now 14 slides; the derivative summary is slide 13 (formerly slide 12). Keep the additional concavity explanation to about two minutes within the existing block. This is a full lesson: reuse the cubic's calculations and keep the opening brief. Example 1.26 is guided; students attempt Example 1.27 before a short check. All parts remain included.
+There are 15 slides: the concavity illustration is slide 5, the inflection process is slide 6, Example 1.23 is slide 7 and the derivative summary is slide 14. Keep the concavity illustration and process to about three minutes combined within the existing block. This is a full lesson: reuse the cubic's calculations and keep the opening brief. Example 1.26 is guided; students attempt Example 1.27 before a short check. All parts remain included.
 
 ### Numerical tables
 
@@ -388,7 +388,7 @@ Example 1.21 shows y=x² or y=−x² with a movable orange tangent and grey comp
 
 Ask: “Can a curve be decreasing and concave up at the same time? What makes you say that?” Give about one minute within Example 1.21 for independent thought and paired reasoning. On x² for x<0, gradients are negative but increasing. This uses Project Zero's What Makes You Say That? (adapted), https://pz.harvard.edu/resources/what-makes-you-say .
 
-Before Example 1.23, a dedicated slide defines an inflection as a change in concavity and uses the additional curve y=x³: blue for concave down (x<0), teal for concave up (x>0), with the origin marked as the inflection. It also states f″<0 means concave down and f″>0 means concave up. Example 1.23 uses the same colour convention. Successive Next clicks reveal numerical values, concavity, the conclusion and inflection marker/tangent, then the two curve colours and matching interval key. The curve remains neutral until the final reveal; Previous reverses the colour and marker stages independently. Example 1.25 uses a neutral Show/Hide button for its graph and table, allowing prediction first.
+Before Example 1.23, a dedicated slide defines an inflection as a change in concavity and uses the additional curve y=x³+x: blue for concave down (x<0), teal for concave up (x>0), with the origin marked as a non-horizontal inflection and an orange tangent of gradient 1. It also states f″<0 means concave down and f″>0 means concave up. A separate process slide then sets f″=0 to identify candidates, uses a table of numerical f″ values to check concavity on either side, and confirms inflection only when concavity changes. The table for y=x³+x has x=−1,0,1; f″=−6,0,6; Concavity Down/–/Up. After confirmation, use the original function for the y-coordinate. Example 1.23 uses the same colour convention. Successive Next clicks reveal numerical values, concavity, the conclusion and inflection marker/tangent, then the two curve colours and matching interval key. The curve remains neutral until the final reveal; Previous reverses the colour and marker stages independently. Example 1.25 uses a neutral Show/Hide button for its graph and table, allowing prediction first.
 
 The AI context continues Lesson 3. Curvature gives information about an error function near a stationary point. Our one-variable illustration does not establish a minimum of a multivariable model in every direction, or a global minimum. Do not imply that all optimisers compute second derivatives. Verified source: Goodfellow, Bengio and Courville, Deep Learning, Chapter 4, https://www.deeplearningbook.org/contents/numerical.html .
 

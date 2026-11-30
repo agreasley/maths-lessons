@@ -1,0 +1,31 @@
+## Finding a point of inflection {#gac4-inflection-process .gac-lesson}
+
+```{=html}
+<div class="gac4-process-layout">
+<ol class="gac4-process-steps">
+<li><strong>Find potential points of inflection.</strong><p>Set <span data-math="f''(x)=0"></span> and solve for <span data-math="x"></span>.</p></li>
+<li><strong>Check the concavity on either side.</strong><p>Make a table using test values on either side of each candidate. Record numerical values of <span data-math="f''(x)"></span>, then the concavity.</p></li>
+<li><strong>Confirm a change in concavity.</strong><p>Only if the concavity changes is the candidate a point of inflection.</p></li>
+</ol>
+<div class="gac4-process-example">
+<h3>For <span data-math="y=x^3+x"></span></h3>
+<p><span data-math="f''(x)=6x=0\quad\Rightarrow\quad x=0"></span></p>
+<table class="gac4-table"><tbody>
+<tr><th scope="row"><span data-math="x"></span></th><td><span data-math="-1"></span></td><td><span data-math="0"></span></td><td><span data-math="1"></span></td></tr>
+<tr><th scope="row"><span data-math="f''(x)"></span></th><td><span data-math="-6"></span></td><td><span data-math="0"></span></td><td><span data-math="6"></span></td></tr>
+<tr><th scope="row">Concavity</th><td class="gac4-down">Down</td><td>–</td><td class="gac4-up">Up</td></tr>
+</tbody></table>
+<p class="gac4-process-conclusion">Down to Up: concavity changes.<br>There is a point of inflection at <span data-math="x=0"></span>.</p>
+</div>
+</div>
+<p class="gac4-process-coordinate">Once confirmed, use the original function to find the <span data-math="y"></span>-coordinate.</p>
+<p class="booklet-cue">Section 1.4.1 · Booklet p. 29 · Method before Example 1.23</p>
+```
+
+::: notes
+About 2 minutes, within the existing concavity block. This is the explicit three-step process requested: set f″=0 for candidates, construct a numerical table to inspect concavity on either side, and confirm an inflection only when the concavity changes. Refer to the same additional curve y=x³+x from the preceding slide. f″=6x gives candidate x=0. The table gives −6,0,6 and Down/–/Up. Therefore concavity changes at x=0; f(0)=0 gives the point (0,0). Its tangent is not horizontal because f′(0)=1.
+
+Emphasise that the zero in the centre is not the deciding evidence: the change from Down to Up is. A change from Up to Down would also confirm inflection. No change means no point of inflection. Retain actual numerical derivative values and do not define the dash. Choose test values in the neighbouring intervals, without crossing another root or discontinuity; for f″=6x its sign is constant in each interval. For the polynomial examples here, f″=0 identifies candidates; other functions may need separate investigation where f″ is undefined. Keep that qualification in teacher notes.
+
+Then apply the process to the original booklet question in Example 1.23. The table here is an additional illustration, not a booklet example or a change to the booklet's values.
+:::

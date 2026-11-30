@@ -272,13 +272,30 @@ All new dynamic mathematical labels use the existing VectorDiagramMath native SV
 | 1.19 | y'=(x−1)(x+2)²(5x+1). Horizontal inflection (−2,0), local maximum (−1/5,26244/3125), local minimum (1,0). y-intercept 8. |
 | 1.20 | y=x³−(9/2)x²+6x; use y(0)=0, y(2)=2 and y'(2)=0. |
 
-Do not call 1/x decreasing across its disconnected domain; justify each interval separately. Distinguish a stationary point from an interval on which the function is constant. For 1.18, the function is strictly decreasing on (−2,2), even though y'=0 at one interior point; the regions where y'<0 exclude that point. Values of local extrema are y-values. All test values in a first-derivative table must lie within the neighbouring intervals separated by all zeros/discontinuities of the derivative. Students must state the chosen x-values and the calculated derivative values; + or − alone is not sufficient. The four-row sign table on slide 11 is a classification summary. Model the numerical evidence in OneNote, then interpret its signs.
+Do not call 1/x decreasing across its disconnected domain; justify each interval separately. Distinguish a stationary point from an interval on which the function is constant. For 1.18, the function is strictly decreasing on (−2,2), even though y'=0 at one interior point; the regions where y'<0 exclude that point. Values of local extrema are y-values. All test values in a first-derivative table must lie within the neighbouring intervals separated by all zeros/discontinuities of the derivative. Students must state the chosen x-values and the calculated derivative values; + or − alone is not sufficient. Slide 11 models the required three-row layout: x-values; numerical f′(x)-values; shape, using short falling, horizontal or rising tangent segments. Its values are x=1,2,3 and f′(x)=−0.5,0,0.5, from f′(x)=(x−2)/2. Reveal the derivative row, shape row and local-minimum conclusion on successive clicks. Use the same layout in OneNote.
 
-| Example | Chosen x-values (including stationary values) | Calculated derivative values in the same order |
-| --- | --- | --- |
-| 1.17 | −5, −4, 0, 2, 3 | 21, 0, −24, 0, 21 |
-| 1.18 | −3, −2, −1, 0, 1, 2, 3 | 675, 0, −45, 0, −45, 0, 675 |
-| 1.19 | −3, −2, −1, −1/5, 0, 1, 2 | 56, 0, 8, 0, −4, 0, 176 |
+For each worked example, use the following table (draw the shape entries as short line segments).
+
+**Example 1.17**
+
+| $x$ | $-5$ | $-4$ | $0$ | $2$ | $3$ |
+| --- | --- | --- | --- | --- | --- |
+| $f'(x)$ | $21$ | $0$ | $-24$ | $0$ | $21$ |
+| Shape | $/$ | $\text{—}$ | $\backslash$ | $\text{—}$ | $/$ |
+
+**Example 1.18**
+
+| $x$ | $-3$ | $-2$ | $-1$ | $0$ | $1$ | $2$ | $3$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $f'(x)$ | $675$ | $0$ | $-45$ | $0$ | $-45$ | $0$ | $675$ |
+| Shape | $/$ | $\text{—}$ | $\backslash$ | $\text{—}$ | $\backslash$ | $\text{—}$ | $/$ |
+
+**Example 1.19**
+
+| $x$ | $-3$ | $-2$ | $-1$ | $-\tfrac15$ | $0$ | $1$ | $2$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $f'(x)$ | $56$ | $0$ | $8$ | $0$ | $-4$ | $0$ | $176$ |
+| Shape | $/$ | $\text{—}$ | $/$ | $\text{—}$ | $\backslash$ | $\text{—}$ | $/$ |
 
 For Example 1.15, briefly name the change in bending at a non-horizontal inflection without introducing the second-derivative test. The first-derivative classification patterns apply to the smooth curves under study; change of concavity remains the definition of inflection. Corners, endpoints and global extrema are considered later.
 

@@ -4,11 +4,18 @@ Consider the curve $y=(x-1)^2(x+2)^3$.
 
 ```{=html}
 <div class="gac3-parts"><p>a) Find the coordinates of any stationary points of the curve, and determine their nature.</p><p>b) Sketch the curve, showing all key features.</p><p>c) State the values of the local maxima and/or minima.</p></div>
-<p class="gac3-reminder"><strong>First-derivative test:</strong> show your test <span data-math="x"></span>-values and the calculated derivative values.</p>
+<p class="gac3-reminder"><strong>First-derivative test:</strong> use rows for <span data-math="x"></span>, <span data-math="f'(x)"></span> and shape.</p>
 <p class="booklet-cue">Example 1.19 · Booklet p. 24</p>
 ```
 
 ::: notes
+Use the same three-row layout as the model table. In the shape row, draw short rising, horizontal or falling line segments. Here f(x) denotes the given y-function.
+
+| $x$ | $-3$ | $-2$ | $-1$ | $-\tfrac15$ | $0$ | $1$ | $2$ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| $f'(x)$ | $56$ | $0$ | $8$ | $0$ | $-4$ | $0$ | $176$ |
+| Shape | $/$ | $\text{—}$ | $/$ | $\text{—}$ | $\backslash$ | $\text{—}$ | $/$ |
+
 Require a numerical derivative table: chosen x-values −3, −2, −1, −1/5, 0, 1, 2; corresponding y′ values 56, 0, 8, 0, −4, 0, 176. Choose one test value in each interval separated by all three stationary x-values. Students must record these derivative values before interpreting their signs.
 
 7 minutes. Use product rule and retain factors:

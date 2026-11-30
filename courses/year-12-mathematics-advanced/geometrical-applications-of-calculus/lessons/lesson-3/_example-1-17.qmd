@@ -4,11 +4,18 @@ Consider the curve $y=x^3+3x^2-24x+5$.
 
 ```{=html}
 <div class="gac3-parts"><p>a) Find the coordinates of any stationary points of the curve, and determine their nature.</p><p>b) Sketch the curve, showing all key features.</p><p>c) State the values of the local maxima and/or minima.</p></div>
-<p class="gac3-reminder"><strong>First-derivative test:</strong> show your test <span data-math="x"></span>-values and the calculated derivative values.</p>
+<p class="gac3-reminder"><strong>First-derivative test:</strong> use rows for <span data-math="x"></span>, <span data-math="f'(x)"></span> and shape.</p>
 <p class="booklet-cue">Example 1.17 · Booklet p. 22</p>
 ```
 
 ::: notes
+Use the same three-row layout as the model table. In the shape row, draw short rising, horizontal or falling line segments. Here f(x) denotes the given y-function.
+
+| $x$ | $-5$ | $-4$ | $0$ | $2$ | $3$ |
+| --- | --- | --- | --- | --- | --- |
+| $f'(x)$ | $21$ | $0$ | $-24$ | $0$ | $21$ |
+| Shape | $/$ | $\text{—}$ | $\backslash$ | $\text{—}$ | $/$ |
+
 Model the required numerical derivative table in OneNote: chosen x-values −5, −4, 0, 2, 3; corresponding y′ values 21, 0, −24, 0, 21. State the chosen test values and calculated derivative values before interpreting the signs. Require this numerical evidence in students' working, not just +,0,−,0,+.
 
 6 minutes. y'=3x^2+6x−24=3(x+4)(x−2). Stationary x-values −4 and 2. y(−4)=85, y(2)=−23. Gradient signs + for x<−4, − for −4<x<2, + for x>2. Therefore (−4,85) is a local maximum and (2,−23) a local minimum. Local maximum value 85; local minimum value −23.

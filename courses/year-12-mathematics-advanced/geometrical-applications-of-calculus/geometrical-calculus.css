@@ -134,10 +134,10 @@
 .reveal .gac3-hinge .hinge-question{font-size:27px}
 .reveal .gac3-hinge .choice{font-size:23px;min-height:67px}
 .reveal .gac3-hinge .hinge-explanation{font-size:23px}
-.reveal .gac3-sign-table{width:100%;font-size:29px;margin:25px 0}
-.reveal .gac3-sign-table th{font-size:24px}
-.reveal .gac3-sign-table td,.reveal .gac3-sign-table th{padding:15px 18px;text-align:center}
-.reveal .gac3-sign-table td:last-child,.reveal .gac3-sign-table th:last-child{text-align:left}
+.reveal .gac3-derivative-table{width:100%;table-layout:fixed;font-size:30px;margin:28px 0;border-collapse:collapse}
+.reveal .gac3-derivative-table th,.reveal .gac3-derivative-table td{padding:19px 20px;text-align:center;vertical-align:middle;border:1px solid var(--rule);font-weight:400}
+.reveal .gac3-derivative-table th:first-child{width:20%;font-weight:700;color:var(--teal)}
+.reveal .gac3-derivative-table .gac3-table-shape{display:block;width:100px;height:60px;max-width:none;max-height:none;margin:0 auto;color:var(--teal)}
 .reveal .gac3-reminder{font-size:25px;margin-top:25px}
 .reveal .gac3-summary{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:25px 0}
 .reveal .gac3-summary p{font-size:27px;line-height:1.45}

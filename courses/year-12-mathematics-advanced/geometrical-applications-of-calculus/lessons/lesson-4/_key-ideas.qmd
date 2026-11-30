@@ -1,0 +1,14 @@
+## What do the derivatives tell us? {#gac4-key-ideas .gac-lesson }
+
+```{=html}
+<div class="gac4-summary">
+<div><h3>First derivative</h3><p>The gradient of the tangent.</p><p><span data-math="f'(a)=0"></span>: a stationary point.</p></div>
+<div><h3>Second derivative</h3><p>How the gradient changes.</p><p>Check either side for a change in concavity.</p></div>
+</div>
+<p class="gac4-takeaway">At a stationary point, a non-zero second derivative classifies the turning point.<br>If it is zero, use further testing.</p>
+<p class="gac-success">I can use second-derivative values to justify concavity, verify points of inflection and classify stationary points, recognising when further testing is needed.</p>
+```
+
+::: notes
+2 minutes. Return to the AI context: minimum error requires evidence about the nearby shape, not just zero gradient. A positive second derivative at a stationary point establishes a local minimum in our one-variable setting; it does not prove the lowest error across all settings. Revisit the observable success criterion. Ask for the distinct jobs of f′ and f″. Numerical derivative values should precede interpretations in written tables.
+:::

@@ -1,0 +1,11 @@
+## Example 1.24 {#gac4-example-1-24 .gac-lesson }
+
+Use the second derivative test to determine the nature of the stationary points for the curve $y=x^3-6x^2+9x-4$.
+
+```{=html}
+<p class="gac4-reminder">Use the derivatives already calculated in Example 1.22.</p><p class="booklet-cue">Example 1.24 · Booklet p. 31</p>
+```
+
+::: notes
+3 minutes. Keep the question unchanged. Reuse f′=3(x−1)(x−3), so stationary x-values are 1 and 3. Evaluate f″=6x−12: f″(1)=−6 gives a local maximum; f″(3)=6 gives a local minimum. Coordinates are (1,0) and (3,−4). Contrast these single-point evaluations at known stationary points with checking both sides to establish an inflection. The point x=2 is an inflection, not a stationary point.
+:::

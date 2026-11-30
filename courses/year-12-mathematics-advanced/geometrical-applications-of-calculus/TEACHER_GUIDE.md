@@ -323,3 +323,106 @@ Keep the full original allocation together: **Cambridge Year 12 Extension 1**.
 - Spicy: Exercise 3A Q21; Exercise 3B Q8(d), Q9, Q16; Exercise 3C Q2(c).
 
 No split, removal or additional textbook questions. The student homework slide contains only this source and allocation.
+
+## Lesson 4: Concavity and the second derivative
+
+One combined 50-minute lesson, as approved. Follow the supplied program's Lesson 4: concavity, points of inflection and the second-derivative test. Cover booklet Sections 1.4–1.5, Examples 1.21–1.27, printed pp. 27–35. Retain every original question, value, subpart and homework allocation. Examples 1.22–1.24 use the same cubic so its derivatives can be reused. Worked solutions remain in presenter notes for OneNote. The old Concavity and the second deriv and Points of inflexion PowerPoints inform the explanations; current booklet numbering is authoritative.
+
+- **What?** We are learning to use the second derivative to determine concavity, identify points of inflection and classify stationary points.
+- **Why?** AI training needs to distinguish a minimum in prediction error from other places where the gradient is zero.
+- **Prior learning:** Calculating second derivatives, interpreting gradient, and classifying stationary points using numerical first-derivative tables.
+- **Success criterion:** I can use second-derivative values to justify concavity, verify points of inflection and classify stationary points, recognising when further testing is needed.
+
+Syllabus alignment is grounded in the supplied program p. 21 and booklet pp. 27, 29 and 31: interpret the second derivative as the gradient function of the first derivative; relate its sign to concavity; define inflection by changing concavity and test either side of roots of f″; use the second derivative to help classify stationary points. A zero second derivative alone does not classify a stationary point or establish inflection.
+
+### Pacing
+
+| Slides | Focus | Minutes |
+| --- | --- | --- |
+| 1–2 | Cover, opening and AI connection | 3 |
+| 3–5 | Changing gradients; Examples 1.21–1.23 | 16 |
+| 6–8 | Second-derivative test; Examples 1.24–1.25 | 10 |
+| 9 | Hinge and response | 3 |
+| 10–11 | Examples 1.26–1.27 | 14 |
+| 12–13 | Success criterion and homework | 4 |
+
+This is a full lesson: reuse the cubic's calculations and keep the opening brief. Example 1.26 is guided; students attempt Example 1.27 before a short check. All parts remain included.
+
+### Numerical tables
+
+Use rows **x**, **f″(x)**, **Concavity** for the second-derivative tables. Concavity entries are **Up**, **Down**, or **–** where f″=0. As requested, do not add a definition of the dash; focus on whether concavity changes either side. First-derivative tables retain x, numerical f′(x), and Shape (short tangent segments). Always record actual derivative values before interpreting them.
+
+Example 1.23:
+
+| $x$ | $1$ | $2$ | $3$ |
+| --- | --- | --- | --- |
+| $f''(x)$ | $-6$ | $0$ | $6$ |
+| Concavity | Down | – | Up |
+
+Example 1.25:
+
+| $x$ | $-1$ | $0$ | $1$ |
+| --- | --- | --- | --- |
+| $f''(x)$ | $12$ | $0$ | $12$ |
+| Concavity | Up | – | Up |
+
+Example 1.26:
+
+| $x$ | $-1$ | $0$ | $1$ | $2$ | $3$ |
+| --- | --- | --- | --- | --- | --- |
+| $f''(x)$ | $36$ | $0$ | $-12$ | $0$ | $36$ |
+| Concavity | Up | – | Down | – | Up |
+
+Example 1.27:
+
+| $x$ | $-1$ | $0$ | $1$ | $3$ | $4$ |
+| --- | --- | --- | --- | --- | --- |
+| $f''(x)$ | $-80$ | $0$ | $-40$ | $0$ | $320$ |
+| Concavity | Down | – | Down | – | Up |
+
+Choose test values within neighbouring intervals separated by all zeros or discontinuities of the derivative under study. The factorised polynomial establishes constancy of sign in each interval; isolated numerical samples alone are not a proof for arbitrary functions. For the polynomial examples, f″=0 gives candidate inflections; investigate concavity separately when f″ is undefined in other functions. Do not confuse f″=0 with a horizontal tangent.
+
+### Visualisation and discussion
+
+Example 1.21 shows y=x² or y=−x² with a movable orange tangent and grey comparison tangents at x=−2,−1,0,1,2. Equal units on the axes. Slider steps of 0.25 and Left/Right steps of 0.5 allow touch operation; end buttons disable at the endpoints. Show reveals the selected numerical gradient, the second derivative and a five-position numerical gradient table. The reveal remains visible while moving to support comparisons. Switching function hides it; Reset restores x² at x=−2 with values hidden. All mathematical diagram labels use the existing native SVG renderer, not foreignObject.
+
+Ask: “Can a curve be decreasing and concave up at the same time? What makes you say that?” Give about one minute within Example 1.21 for independent thought and paired reasoning. On x² for x<0, gradients are negative but increasing. This uses Project Zero's What Makes You Say That? (adapted), https://pz.harvard.edu/resources/what-makes-you-say .
+
+Example 1.23 reveals numerical values, then concavity, then the conclusion and inflection marker/tangent on successive Next clicks. Example 1.25 uses a neutral Show/Hide button for its graph and table, allowing prediction first.
+
+The AI context continues Lesson 3. Curvature gives information about an error function near a stationary point. Our one-variable illustration does not establish a minimum of a multivariable model in every direction, or a global minimum. Do not imply that all optimisers compute second derivatives. Verified source: Goodfellow, Bengio and Courville, Deep Learning, Chapter 4, https://www.deeplearningbook.org/contents/numerical.html .
+
+### Worked checks
+
+| Example | Result |
+| --- | --- |
+| 1.21 | x²: f′=2x increases, f″=2; −x²: f′=−2x decreases, f″=−2. Concavity concerns changing gradient, not the sign of the gradient. |
+| 1.22 | f′=3(x−1)(x−3), f″=6(x−2). Increasing x<1 or x>3; decreasing 1<x<3. Concave down x<2, up x>2. |
+| 1.23 | Inflection (2,−2); f′(2)=−3 so non-horizontal. |
+| 1.24 | At x=1, f″=−6: local maximum (1,0). At x=3, f″=6: local minimum (3,−4). |
+| 1.25 | f′=4x³, f″=12x². No concavity change at zero; no inflection. First-derivative values −4,0,4 show local minimum (0,0). |
+| 1.26 | f′=4x²(x−3), f″=12x(x−2). Horizontal inflection (0,0), non-horizontal inflection (2,−16), local minimum (3,−27). Roots 0 and 4; both ends upward. |
+| 1.27 | f′=5x³(x−4), f″=20x²(x−3). Local maximum (0,0), local minimum (4,−256). Only inflection (3,−162), gradient −135. Roots 0 and 5; left end downward, right end upward. |
+
+The original PowerPoint incorrectly says concave up for a maximum; use concave down as in the current booklet. The source booklet already handles f″=0 carefully; preserve that mathematics without adding a definition to the concavity-table dash.
+
+### Hinge
+
+“For a smooth curve y=f(x), f′(0)=3 and f″(x)=2x. What occurs at x=0?” Display x=−1,0,1 and numerical f″ values −2,0,2.
+
+1. A local minimum: applies the first-derivative sign-change rule to f″.
+2. A local maximum: confuses the derivative being tested and/or the direction of the change.
+3. A horizontal point of inflection: recognises changing concavity but treats f″=0 as a horizontal tangent.
+4. **A non-horizontal point of inflection:** correct. Concavity changes; f′(0)=3≠0.
+
+The graph's y-coordinate is unknown. A consistent function is x³/3+3x+C. Use the 60-second adjustable timer, independent thinking and simultaneous 1–4 fingers on the teacher's cue. Expiry does not reveal; answer reveal is separate; Reset hides and clears. Ready: ask which fact establishes inflection and which establishes non-horizontal, then proceed. Divided: paired reasons and revote. Needs explanation: revisit Example 1.23's distinction between tangent gradient and concavity before rechecking. Diagnostic approach: Craig Barton, https://tipsforteachers.co.uk/diagnostic-questions/ .
+
+### Homework 4 and 5
+
+Both original sets are included in this combined lesson, as approved. Cambridge Year 12 Extension 1, Exercise 3E. Student slide contains only the source, set headings and questions.
+
+| Level | Homework 4 (p. 30) | Homework 5 (p. 35) |
+| --- | --- | --- |
+| Mild | Q1, Q2(a,c), Q4(a), Q5, Q13(a,b) | Q3(a,c), Q8, Q14 |
+| Medium | Q1, Q5, Q7, Q12, Q13 | Q3(b,d), Q9, Q11, Q14 |
+| Spicy | Q7, Q12, Q13, Q15(a,c,d), Q18(b,c) | Q10(a,b), Q11, Q14, Q19, Q22 |

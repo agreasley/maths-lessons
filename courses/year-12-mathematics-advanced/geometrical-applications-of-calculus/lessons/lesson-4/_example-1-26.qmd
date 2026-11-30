@@ -1,0 +1,18 @@
+## Example 1.26 {#gac4-example-1-26 .gac-lesson }
+
+Consider the curve $f(x)=x^4-4x^3$.
+
+```{=html}
+<div class="gac3-parts"><p>a) Use the second derivative, if possible to determine the nature of any stationary points of the curve.</p><p>b) Find any points of inflexion</p><p>c) Hence sketch the graph of <span data-math="y=f(x)"></span> showing all key features.</p></div><p class="gac4-reminder">Show numerical derivative values in your tables.</p><p class="booklet-cue">Example 1.26 · Booklet p. 33</p>
+```
+
+::: notes
+6 minutes, guided working in OneNote. f′=4x²(x−3), f″=12x(x−2). Stationary points: (0,0) and (3,−27). At x=3, f″=36, so local minimum. At zero the second-derivative test is inconclusive. First derivative values at x=−1,0,1 are −16,0,−8: decreasing, horizontal, decreasing. Second derivative changes concavity at zero, confirming a horizontal inflection.
+
+| $x$ | $-1$ | $0$ | $1$ | $2$ | $3$ |
+| --- | --- | --- | --- | --- | --- |
+| $f''(x)$ | $36$ | $0$ | $-12$ | $0$ | $36$ |
+| Concavity | Up | – | Down | – | Up |
+
+Inflections: (0,0) and (2,−16). The latter has f′(2)=−16, so non-horizontal. Sketch: f=x³(x−4), roots 0 and 4; both ends tend upwards. The origin is a stationary crossing, not a turning point. Decreasing for x<3 apart from the isolated stationary point at zero; increasing for x>3. No additional computed result appears on the student slide.
+:::

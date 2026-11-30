@@ -1,0 +1,20 @@
+## Points of inflection · Example 1.23 {#gac4-example-1-23 .gac-lesson }
+
+```{=html}
+<p class="gac4-definition">A point of inflection is a point where the curve <strong>changes concavity</strong>.</p>
+<p class="gac4-source">Find the coordinates of any points of inflexion for the curve <span data-math="y=x^3-6x^2+9x-4"></span>.</p>
+<div class="gac4-inflection-layout"><div>
+<p class="gac4-formula"><span data-math="f''(x)=6x-12"></span></p>
+<table class="gac4-table"><tbody><tr><th scope="row"><span data-math="x"></span></th><td><span data-math="1"></span></td><td><span data-math="2"></span></td><td><span data-math="3"></span></td></tr><tr class="fragment" data-fragment-index="0"><th scope="row"><span data-math="f''(x)"></span></th><td><span data-math="-6"></span></td><td><span data-math="0"></span></td><td><span data-math="6"></span></td></tr><tr class="fragment" data-fragment-index="1"><th scope="row">Concavity</th><td>Down</td><td>–</td><td>Up</td></tr></tbody></table>
+<p class="gac4-small fragment" data-fragment-index="2">Concavity changes at <span data-math="x=2"></span>.<br>Use the original function for the coordinate.</p>
+</div><svg data-gac4-cubic viewBox="0 0 520 355" role="img" aria-label="Cubic curve with concavity changing at x equals 2; a later reveal marks the point of inflection"></svg></div>
+<p class="booklet-cue">Section 1.4.1 · Example 1.23 · Booklet p. 29</p>
+```
+
+::: notes
+5 minutes. Original question retained. Solve f″(x)=0: x=2. Use the numerical table and inspect either side: f″<0 for x<2 and f″>0 for x>2. This establishes a point of inflection. y(2)=−2, so the point is (2,−2). Its tangent gradient is f′(2)=−3: the inflection is non-horizontal.
+
+Next clicks reveal the numerical second-derivative row, then Concavity Down/–/Up, then the conclusion and the marked point on the graph. There is no student-facing definition of the dash. The point label and tangent are in the same SVG group as the marker; hidden until the conclusion fragment. The graph initially uses one colour so it does not announce the change in concavity before the table. Changing concavity is the evidence, not just obtaining zero.
+
+For the twice-differentiable polynomial examples here, roots of f″ are candidates. In more general cases where f″ is undefined, investigate concavity separately; do not teach f″=0 as a universal necessary condition for all possible inflections. This caveat belongs in teacher guidance, not an additional slide.
+:::

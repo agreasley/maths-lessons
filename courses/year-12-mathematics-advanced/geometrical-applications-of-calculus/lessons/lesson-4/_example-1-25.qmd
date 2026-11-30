@@ -1,0 +1,17 @@
+## Example 1.25 {#gac4-example-1-25 .gac-lesson }
+
+Consider the curve $y=x^4$.
+
+```{=html}
+<div class="gac4-quartic-layout"><div class="gac4-parts"><p>a) Sketch the graph on a set of axes.</p><p>b) Attempt to use the second derivative test to determine the nature of any stationary points. What do you notice?</p><p>c) Attempt to find any points of inflexion. What do you notice?</p><p>d) What is the nature of the stationary point?</p></div>
+<div class="gac4-quartic-reveal" data-module="reveal-panel"><button class="toggle-panel" aria-pressed="false" aria-controls="gac4-quartic-panel">Show</button><div class="panel-answer" id="gac4-quartic-panel" hidden><svg data-gac4-quartic viewBox="0 0 430 270" role="img" aria-label="Graph of y equals x to the fourth, curving upward on both sides of its minimum at the origin"></svg>
+<table class="gac4-table"><tbody><tr><th scope="row"><span data-math="x"></span></th><td><span data-math="-1"></span></td><td><span data-math="0"></span></td><td><span data-math="1"></span></td></tr><tr><th scope="row"><span data-math="f''(x)"></span></th><td><span data-math="12"></span></td><td><span data-math="0"></span></td><td><span data-math="12"></span></td></tr><tr><th scope="row">Concavity</th><td>Up</td><td>–</td><td>Up</td></tr></tbody></table>
+</div></div></div>
+<p class="booklet-cue">Example 1.25 · Booklet p. 32</p>
+```
+
+::: notes
+5 minutes. Retain all four parts and ask for predictions before the neutral Show button. Let f(x)=x⁴. f′=4x³ gives stationary point (0,0). f″=12x² gives f″(0)=0, so the second-derivative test at that point does not classify it. The numerical concavity table shows 12,0,12 with Up,–,Up, hence no change in concavity and no inflection. No definition of the dash is needed.
+
+For classification use the first derivative: x=−1,0,1 gives f′=−4,0,4, with falling, horizontal, rising line segments in the Shape row. Thus (0,0) is a local minimum. The contrast is deliberate: f″=0 can occur at a minimum. Do not imply that zero establishes inflection. Show/Hide controls the supporting graph and second-derivative table only; complete the reasoning in OneNote.
+:::

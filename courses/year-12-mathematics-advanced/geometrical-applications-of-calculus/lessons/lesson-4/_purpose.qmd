@@ -1,0 +1,17 @@
+## What, why and prior learning {#gac4-purpose .gac-lesson }
+
+```{=html}
+<div class="gac-intentions">
+<div class="gac-intention"><strong>What?</strong><p>We are learning to use the second derivative to determine concavity, identify points of inflection and classify stationary points.</p></div>
+<div class="gac-intention"><strong>Why?</strong><p>AI training needs to distinguish a minimum in prediction error from other places where the gradient is zero.</p></div>
+<div class="gac-intention gac-prior"><strong>Prior learning</strong><p>Calculating second derivatives, interpreting gradient, and classifying stationary points using numerical first-derivative tables.</p></div>
+</div>
+```
+
+::: notes
+3 minutes including cover. Success criterion: I can use second-derivative values to justify concavity, verify points of inflection and classify stationary points, recognising when further testing is needed.
+
+Connect to Lesson 3: a zero gradient by itself does not establish minimum prediction error. Curvature gives additional information about the nearby shape. Our one-variable illustration is the foundation of a more general optimisation idea; real machine-learning models typically have many parameters. Do not suggest that all training algorithms explicitly compute second derivatives, that a minimum in one direction proves a multivariable minimum, or that a local minimum is necessarily global. No additional AI calculation is required.
+
+Verified source: Goodfellow, Bengio and Courville, Deep Learning, Chapter 4, Gradient-Based Optimization, https://www.deeplearningbook.org/contents/numerical.html .
+:::

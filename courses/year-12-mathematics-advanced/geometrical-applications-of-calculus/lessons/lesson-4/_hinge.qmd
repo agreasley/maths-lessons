@@ -1,0 +1,27 @@
+## Hinge question {#gac4-hinge .gac-lesson }
+
+```{=html}
+<div data-module="hinge" data-correct="4" class="hinge numeric-choices gac-hinge gac4-hinge">
+<p class="hinge-question">For a smooth curve <span data-math="y=f(x)"></span>, <span data-math="f'(0)=3"></span> and <span data-math="f''(x)=2x"></span>.<br>What occurs at <span data-math="x=0"></span>?</p>
+<div class="hinge-toolbar"><div class="time" role="timer" aria-label="Time remaining">1:00</div><div class="toolbar"><label>Seconds <select class="timer-duration" aria-label="Question duration"><option>30</option><option>45</option><option selected>60</option><option>90</option><option>120</option></select></label><button class="timer-start primary">Start</button><button class="reset-question">Reset</button></div></div>
+<table class="gac4-table"><tbody><tr><th scope="row"><span data-math="x"></span></th><td><span data-math="-1"></span></td><td><span data-math="0"></span></td><td><span data-math="1"></span></td></tr><tr><th scope="row"><span data-math="f''(x)"></span></th><td><span data-math="-2"></span></td><td><span data-math="0"></span></td><td><span data-math="2"></span></td></tr></tbody></table>
+<div class="choices">
+<button class="choice" data-answer="1" aria-pressed="false"><b>1</b><span>A local minimum.</span></button>
+<button class="choice" data-answer="2" aria-pressed="false"><b>2</b><span>A local maximum.</span></button>
+<button class="choice" data-answer="3" aria-pressed="false"><b>3</b><span>A horizontal point of inflection.</span></button>
+<button class="choice" data-answer="4" aria-pressed="false"><b>4</b><span>A non-horizontal point of inflection.</span></button>
+</div>
+<div class="hinge-bottom"><p>Fist on chest. Think quietly.<br>On “show”, hold up 1–4 fingers.</p><button class="reveal-answer primary">Reveal answer</button></div>
+<div class="hinge-explanation" hidden><strong>4.</strong> Concavity changes from down to up.<br>The tangent is not horizontal because <span data-math="f'(0)=3\ne0"></span>.</div>
+</div>
+```
+
+::: notes
+3 minutes. Additional diagnostic, not a booklet example. Correct answer 4. f″=2x is negative throughout x<0 and positive throughout x>0, so concavity changes at zero. f′(0)=3 establishes that the inflection is non-horizontal. One consistent function is f(x)=x³/3+3x+C. Nothing specifies the y-coordinate of the point.
+
+1 applies the first-derivative sign-change test to the second derivative. 2 confuses which derivative is being tested and/or the direction of the change. 3 recognises an inflection but assumes f″=0 means a horizontal tangent, ignoring f′(0)=3.
+
+Default 60-second adjustable timer. Fist on chest, independent thinking, simultaneous 1–4 fingers on the teacher's verbal “show” cue. Expiry does not reveal the answer; Reveal answer is separate; Reset clears choices and hides the answer. Ready: ask which fact establishes inflection and which establishes non-horizontal, then proceed. Divided: paired reasons and revote before revealing. Needs explanation: separate the tangent-gradient question from the changing-gradient question, revisit Example 1.23, then recheck.
+
+Craig Barton, Diagnostic questions: https://tipsforteachers.co.uk/diagnostic-questions/ .
+:::

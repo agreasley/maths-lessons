@@ -1,0 +1,14 @@
+## Homework 4 and 5 {#gac4-homework .gac-lesson }
+
+```{=html}
+<p class="gac4-homework-source">Cambridge Year 12 Extension 1 · Exercise 3E</p>
+<table class="gac4-homework-table"><thead><tr><th></th><th>Homework 4<br><small>Concavity and points of inflection</small></th><th>Homework 5<br><small>The second derivative test</small></th></tr></thead><tbody>
+<tr><th scope="row">Mild</th><td>Q1, Q2(a,c), Q4(a), Q5,<br>Q13(a,b)</td><td>Q3(a,c), Q8, Q14</td></tr>
+<tr><th scope="row">Medium</th><td>Q1, Q5, Q7, Q12, Q13</td><td>Q3(b,d), Q9, Q11, Q14</td></tr>
+<tr><th scope="row">Spicy</th><td>Q7, Q12, Q13, Q15(a,c,d),<br>Q18(b,c)</td><td>Q10(a,b), Q11, Q14,<br>Q19, Q22</td></tr>
+</tbody></table>
+```
+
+::: notes
+2 minutes. Both original allocations were approved with the combined lesson. Homework 4 is on booklet p. 30 and Homework 5 on p. 35. Preserve all questions. The course listing is Mathematics Advanced; the supplied booklet specifies Cambridge Year 12 Extension 1. No question mapping has been invented. The student slide contains only homework headings, source and allocations.
+:::

@@ -1,0 +1,29 @@
+## Example 1.21 {#gac4-example-1-21 .gac-lesson }
+
+```{=html}
+<p class="gac4-source">Explain the relationship between the concavity of a graph and its second derivative using a graphical example.</p>
+<div data-gac4-tangents>
+<div class="gac4-visual-layout">
+<svg class="gac4-tangent-graph" viewBox="0 0 600 340" role="img" aria-label="Parabola with a movable tangent and five comparison tangents"></svg>
+<div class="gac4-controls">
+<p>Moving from left to right, are the <strong>gradients</strong> increasing or decreasing?</p>
+<div class="toolbar"><button data-parabola="1" aria-pressed="true"><span data-math="y=x^2"></span></button><button data-parabola="-1" aria-pressed="false"><span data-math="y=-x^2"></span></button></div>
+<label>Position <span data-math="x"></span> <output>-2</output><input aria-label="Tangent position x" type="range" min="-2" max="2" step="0.25" value="-2"></label>
+<div class="toolbar"><button data-step="-1" aria-label="Move tangent left">Left</button><button data-step="1" aria-label="Move tangent right">Right</button><button class="gac4-show" aria-expanded="false" aria-controls="gac4-tangent-result">Show</button><button class="gac4-reset">Reset</button></div>
+<div id="gac4-tangent-result" class="gac4-tangent-result" hidden aria-live="polite"></div>
+</div></div>
+<div class="gac4-gradient-comparison" hidden></div>
+<p class="gac4-question">Can a curve be decreasing and concave up at the same time?</p>
+</div>
+<p class="booklet-cue">Example 1.21 · Booklet p. 27</p>
+```
+
+::: notes
+6 minutes. This preserves the original open graphical prompt. Use y=x² and y=−x² as the supporting examples. Positive second derivative means that the first derivative increases as x increases, not necessarily that the original function increases.
+
+Start at x=−2 on y=x². Students predict what happens to tangent gradients moving right. Show reveals the numerical gradient at the selected point, f″=2, and the comparison row −4,−2,0,2,4 at x=−2,−1,0,1,2. Move using the slider or Left/Right buttons. The reveal remains visible while moving so values can be compared. Switching curve hides the values; Show again reveals 4,2,0,−2,−4 and f″=−2 for −x². Reset restores x², x=−2 and hidden values. Grey tangents are comparison positions; orange identifies the selected tangent. Axes use equal units.
+
+Exact discussion prompt: “Can a curve be decreasing and concave up at the same time? What makes you say that?” Give 20 seconds independent thinking and about 40 seconds paired explanation within the six minutes. For x² on x<0 the gradients are negative but increasing towards zero. Elicit actual values, not just a visual description.
+
+Project Zero, Harvard Graduate School of Education, What Makes You Say That? (adapted): https://pz.harvard.edu/resources/what-makes-you-say .
+:::

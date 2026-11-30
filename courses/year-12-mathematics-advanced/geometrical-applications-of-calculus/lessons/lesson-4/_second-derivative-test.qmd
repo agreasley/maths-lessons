@@ -1,0 +1,17 @@
+## The second-derivative test {#gac4-second-derivative-test .gac-lesson }
+
+```{=html}
+<p class="gac4-definition">First establish that the point is stationary: <span data-math="f'(a)=0"></span>.</p>
+<div class="gac4-test-panels">
+<div><svg data-gac4-extremum="minimum" viewBox="0 0 480 210" role="img" aria-label="Concave-up curve with a horizontal tangent at a local minimum"></svg><p><span data-math="f''(a)>0"></span> · concave up</p><p class="fragment" data-fragment-index="0"><strong>Local minimum</strong></p></div>
+<div><svg data-gac4-extremum="maximum" viewBox="0 0 480 210" role="img" aria-label="Concave-down curve with a horizontal tangent at a local maximum"></svg><p><span data-math="f''(a)<0"></span> · concave down</p><p class="fragment" data-fragment-index="0"><strong>Local maximum</strong></p></div>
+</div>
+<p class="gac4-zero fragment" data-fragment-index="1">If <span data-math="f''(a)=0"></span>, use further testing.</p>
+<p class="booklet-cue">Section 1.5 · Booklet p. 31</p>
+```
+
+::: notes
+2 minutes. Explain the geometric argument: a stationary point on an upward-bending curve is a minimum; on a downward-bending curve it is a maximum. Do not omit the prerequisite f′(a)=0. Both classifications reveal together, then the zero case appears on the next click. Example 1.25 will establish why zero is inconclusive for classifying a stationary point.
+
+The old Concavity and the second deriv PowerPoint has a typo saying “concave up” for the maximum case. Use the current booklet's correct concave-down statement. This does not alter any booklet example.
+:::

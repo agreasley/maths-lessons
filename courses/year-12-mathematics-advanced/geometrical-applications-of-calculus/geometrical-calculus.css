@@ -143,3 +143,58 @@
 .reveal .gac3-summary p{font-size:27px;line-height:1.45}
 .reveal .gac3-summary strong{color:var(--teal)}
 .reveal .gac3-homework .homework-level{font-size:26px;padding:23px 0;line-height:1.45}
+
+/* Lesson 4: tangent gradients, numerical concavity tables and second-derivative tests. */
+.reveal .gac4-source{font-size:27px;line-height:1.4;margin:12px 0 18px}
+.reveal .gac4-visual-layout{display:grid;grid-template-columns:600px 1fr;gap:35px;align-items:start}
+.reveal .gac-lesson .gac4-tangent-graph{display:block;width:600px;height:340px;max-width:none;max-height:none;margin:0}
+.reveal .gac4-controls p{font-size:25px;line-height:1.35;margin:0 0 12px}
+.reveal .gac4-controls .toolbar{gap:8px;margin:10px 0}
+.reveal .gac4-controls button{font-size:20px;min-height:49px;padding:9px 13px}
+.reveal .gac4-controls label{display:block;font-size:23px;margin-top:15px}
+.reveal .gac4-controls output{float:right;color:var(--teal);font-variant-numeric:tabular-nums}
+.reveal .gac4-controls input{display:block;margin:2px 0;height:42px}
+.reveal .gac4-tangent-result{border-left:4px solid var(--teal);padding-left:16px;margin-top:14px}
+.reveal .gac4-tangent-result p{font-size:24px;margin:8px 0}
+.reveal .gac4-gradient-comparison{height:102px}
+.reveal .gac4-gradient-comparison table{font-size:26px;margin:4px 0}
+.reveal .gac4-gradient-comparison td,.reveal .gac4-gradient-comparison th{padding:5px 12px;font-size:25px}
+.reveal .gac4-question{font-size:27px;color:var(--teal);margin:13px 0 0}
+.reveal #gac4-example-1-21 .booklet-cue,.reveal [data-preview-of="gac4-example-1-21"] .booklet-cue{margin-top:13px;padding-top:8px}
+.reveal .gac4-definition{font-size:30px;line-height:1.35;margin:18px 0 24px}
+.reveal .gac4-definition strong{color:var(--teal)}
+.reveal .gac4-inflection-layout{display:grid;grid-template-columns:1fr 520px;gap:30px;align-items:center;margin-top:25px}
+.reveal .gac4-inflection-layout svg{display:block;width:520px;height:355px;max-width:none;max-height:none;margin:0}
+.reveal .gac4-formula{font-size:29px;margin:0 0 18px}
+.reveal .gac4-table{width:100%;table-layout:fixed;font-size:28px;margin:20px 0;border-collapse:collapse}
+.reveal .gac4-table th,.reveal .gac4-table td{padding:16px 12px;text-align:center;vertical-align:middle;border:1px solid var(--rule);font-weight:400;font-size:27px}
+.reveal .gac4-table th:first-child{width:25%;font-weight:700;color:var(--teal)}
+.reveal .gac4-small{font-size:25px;line-height:1.4}
+.reveal .gac4-test-panels{display:grid;grid-template-columns:1fr 1fr;gap:45px;margin:25px 0}
+.reveal .gac4-test-panels>div+div{border-left:1px solid var(--rule);padding-left:25px}
+.reveal .gac4-test-panels svg{display:block;width:480px;height:210px;max-width:none;max-height:none;margin:0 auto}
+.reveal .gac4-test-panels p{text-align:center;font-size:29px;margin:16px 0}
+.reveal .gac4-test-panels strong{color:var(--teal)}
+.reveal .gac4-zero{border-top:1px solid var(--rule);padding-top:20px;font-size:29px}
+.reveal .gac4-reminder{font-size:26px;color:var(--teal);margin-top:35px}
+.reveal .gac4-quartic-layout{display:grid;grid-template-columns:1fr 430px;gap:40px;align-items:start}
+.reveal .gac4-parts p{font-size:27px;line-height:1.4;margin:0 0 21px}
+.reveal .gac4-quartic-reveal svg{display:block;width:430px;height:270px;max-width:none;max-height:none;margin:10px 0 0}
+.reveal .gac4-quartic-reveal .gac4-table{margin:10px 0;font-size:24px}
+.reveal .gac4-quartic-reveal .gac4-table td,.reveal .gac4-quartic-reveal .gac4-table th{font-size:23px;padding:13px 7px}
+.reveal .gac4-quartic-reveal .gac4-table th:first-child{width:30%;font-size:21px}
+.reveal .gac4-hinge .gac4-table{max-width:760px;margin:14px auto}
+.reveal .gac4-hinge .gac4-table th,.reveal .gac4-hinge .gac4-table td{padding:8px 16px;font-size:25px}
+.reveal .gac4-hinge .choices{grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.reveal .gac4-hinge .choice{min-height:78px;font-size:25px}
+.reveal .gac4-hinge .hinge-explanation{font-size:24px;margin-top:13px}
+.reveal .gac4-summary{display:grid;grid-template-columns:1fr 1fr;gap:45px;margin:35px 0}
+.reveal .gac4-summary h3{font-size:30px;color:var(--teal)}
+.reveal .gac4-summary p{font-size:28px;line-height:1.4}
+.reveal .gac4-takeaway{font-size:28px;line-height:1.5;margin:30px 0}
+.reveal .gac4-homework-source{font-size:28px;margin:20px 0 30px}
+.reveal .gac4-homework-table{font-size:26px;margin-top:20px}
+.reveal .gac4-homework-table th{font-size:28px;text-align:left;padding:20px 16px;vertical-align:top}
+.reveal .gac4-homework-table td{font-size:25px;text-align:left;padding:30px 16px;line-height:1.5}
+.reveal .gac4-homework-table small{display:block;font-size:20px;line-height:1.35;margin-top:8px;color:var(--muted)}
+.reveal .gac4-homework-table tbody th{color:var(--teal);font-size:26px;padding-top:30px}

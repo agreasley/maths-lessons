@@ -1,0 +1,15 @@
+## Example 1.22 {#gac4-example-1-22 .gac-lesson }
+
+Consider the curve $y=x^3-6x^2+9x-4$. For what values of $x$ is the curve:
+
+```{=html}
+<div class="gac3-parts"><p>a) increasing;</p><p>b) decreasing;</p><p>c) concave up;</p><p>d) concave down?</p></div><p class="booklet-cue">Example 1.22 · Booklet p. 28</p>
+```
+
+::: notes
+5 minutes. Complete in OneNote. Retain all four parts. Let f denote the supplied y-function. f′(x)=3(x−1)(x−3), f″(x)=6(x−2). Increasing for x<1 or x>3; decreasing for 1<x<3. Concave up for x>2; concave down for x<2.
+
+Use numerical evaluations in any derivative table. First derivative: x=0,1,2,3,4 gives 9,0,−3,0,9. Second derivative: x=1,2,3 gives −6,0,6. Row 3 of a first-derivative table is Shape (line segments); row 3 of a second-derivative table is Concavity (Down, –, Up). No definition of the dash is needed: focus on the values and behaviour either side.
+
+For 2<x<3 the curve is decreasing and concave up. Retrieve the distinction from Example 1.21. Keep the calculated derivatives available for Examples 1.23 and 1.24; do not redo their algebra.
+:::

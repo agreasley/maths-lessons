@@ -1,0 +1,17 @@
+## Concavity and points of inflection {#gac4-concavity .gac-lesson}
+
+```{=html}
+<p class="gac4-definition">A point of inflection is a point where the curve <strong>changes concavity</strong>.</p>
+<div class="gac4-concavity-layout"><div class="gac4-concavity-rules">
+<div class="gac4-down"><h3>Concave down</h3><p><span data-math="f''(x)<0"></span></p><p>The gradient is decreasing.</p></div>
+<div class="gac4-up"><h3>Concave up</h3><p><span data-math="f''(x)>0"></span></p><p>The gradient is increasing.</p></div>
+</div><div><p class="gac4-example-curve">Example curve: <span data-math="y=x^3"></span></p><svg data-gac4-concavity viewBox="0 0 560 370" role="img" aria-label="Graph of y equals x cubed: blue and concave down for negative x, teal and concave up for positive x, with a point of inflection at the origin"></svg></div></div>
+<p class="gac4-concavity-connection">The colour changes where the concavity changes.</p>
+<p class="booklet-cue">Section 1.4.1 · Booklet p. 29 · Additional graphical illustration</p>
+```
+
+::: notes
+2 minutes, within the concavity block. The additional example y=x³ illustrates the definition before Example 1.23. f″=6x is negative for x<0 and positive for x>0; concavity changes at the origin. Blue denotes concave down and teal denotes concave up throughout these two slides. Labels and text provide the meaning in addition to colour. This graph has a horizontal inflection; Example 1.23 then shows a non-horizontal inflection. Inflection means a change in concavity, not necessarily a horizontal tangent.
+
+Point to each region while linking its concavity to the sign of f″. Ask: “What changes as we pass through the marked point?” Expected: concavity, from down to up. This is an additional illustration, not a replacement or renumbering of a booklet example. Keep the numerical-table convention Up/Down/– without defining the dash.
+:::

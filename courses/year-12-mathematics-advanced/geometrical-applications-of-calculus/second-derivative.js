@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   if (!document.querySelector('.slides [data-gac4-tangents]')) return;
-  const C={ink:'#152e3b',muted:'#607078',rule:'#d7d8ce',teal:'#007f78',orange:'#b55224'};
+  const C={ink:'#152e3b',muted:'#607078',rule:'#d7d8ce',teal:'#007f78',orange:'#b55224',blue:'#3b66a8'};
   const label=(x,y,tex,c=C.ink,size=24)=>window.VectorDiagramMath.label(x,y,tex,c,size);
   const line=(x1,y1,x2,y2,c=C.muted,w=1.5,extra='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" ${extra}/>`;
   const text=(x,y,value,c=C.muted,size=20,anchor='middle')=>`<text x="${x}" y="${y}" fill="${c}" font-family="Arial,sans-serif" font-size="${size}" text-anchor="${anchor}">${value}</text>`;
@@ -51,12 +51,32 @@
     for(const x of [1,2,3,4])out+=line(sx(x),sy(0)-4,sx(x),sy(0)+4)+text(sx(x),sy(0)+24,x);
     out+=text(sx(0)-14,sy(0)+24,'0');
     for(const y of [-6,-4,-2])out+=line(sx(0)-4,sy(y),sx(0)+4,sy(y))+text(sx(0)-17,sy(y)+6,y,C.muted,19,'end');
-    out+=curve(path(f,-.18,4.18,sx,sy));
+    out+=`<g class="gac4-cubic-down">${curve(path(f,-.18,2,sx,sy),C.ink)}</g><g class="gac4-cubic-up">${curve(path(f,2,4.18,sx,sy),C.ink)}</g>`;
     out+=`<g class="gac4-cubic-marker" opacity="0">${line(sx(1.6),sy(-2+1.2),sx(2.4),sy(-2-1.2),C.orange,3.5)}<circle cx="${sx(2)}" cy="${sy(-2)}" r="5" fill="${C.orange}"/>${label(sx(2)+80,sy(-2)-5,'(2,-2)',C.orange,26)}</g>`;
     svg.innerHTML=out;
     const section=svg.closest('section');
-    const update=()=>svg.querySelector('.gac4-cubic-marker').setAttribute('opacity',section.querySelector('.gac4-small').classList.contains('visible')?'1':'0');
+    const update=()=>{
+      const marked=section.querySelector('.gac4-small').classList.contains('visible');
+      const coloured=section.querySelector('.gac4-concavity-key').classList.contains('visible');
+      svg.querySelector('.gac4-cubic-marker').setAttribute('opacity',marked?'1':'0');
+      svg.querySelector('.gac4-cubic-down path').setAttribute('stroke',coloured?C.blue:C.ink);
+      svg.querySelector('.gac4-cubic-up path').setAttribute('stroke',coloured?C.teal:C.ink);
+      svg.dataset.concavityRevealed=String(coloured);
+    };
     window.Reveal.on('fragmentshown',update);window.Reveal.on('fragmenthidden',update);window.Reveal.on('slidechanged',update);update();
+  }
+  function concavity(svg){
+    const sx=x=>280+100*x,sy=y=>185-32*y,f=x=>x*x*x;
+    let out=line(50,sy(0),510,sy(0))+line(sx(0),350,sx(0),20);
+    out+=label(532,sy(0),'x',C.ink,24)+label(sx(0)+19,17,'y',C.ink,24);
+    for(const x of [-1,1])out+=line(sx(x),sy(0)-4,sx(x),sy(0)+4)+text(sx(x),sy(0)+25,x);
+    for(const y of [-4,-2,2,4])out+=line(sx(0)-4,sy(y),sx(0)+4,sy(y))+text(sx(0)-16,sy(y)+6,y,C.muted,19,'end');
+    out+=text(sx(0)-14,sy(0)+25,0);
+    out+=curve(path(f,-1.65,0,sx,sy),C.blue,4)+curve(path(f,0,1.65,sx,sy),C.teal,4);
+    out+=`<circle cx="${sx(0)}" cy="${sy(0)}" r="5" fill="${C.orange}"/>`;
+    out+=line(sx(0)-7,sy(0)-7,210,100,C.orange,1.5)+text(150,80,'Point of inflection',C.orange,21);
+    out+=text(145,350,'Concave down',C.blue,22)+text(445,30,'Concave up',C.teal,22);
+    svg.innerHTML=out;
   }
   function extremum(svg){
     const up=svg.dataset.gac4Extremum==='minimum',sx=x=>240+75*x,sy=y=>up?165-35*y:45+35*y;
@@ -80,6 +100,7 @@
     if(!window.VectorDiagramMath?.ready||!window.Reveal?.isReady()||!window.katex){setTimeout(boot,40);return;}
     document.querySelectorAll('.slides [data-gac4-tangents]').forEach(tangents);
     document.querySelectorAll('.slides [data-gac4-cubic]').forEach(cubic);
+    document.querySelectorAll('.slides [data-gac4-concavity]').forEach(concavity);
     document.querySelectorAll('.slides [data-gac4-extremum]').forEach(extremum);
     document.querySelectorAll('.slides [data-gac4-quartic]').forEach(quartic);
     document.body.dataset.gac4Ready='true';

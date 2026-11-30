@@ -198,3 +198,20 @@
 .reveal .gac4-homework-table td{font-size:25px;text-align:left;padding:30px 16px;line-height:1.5}
 .reveal .gac4-homework-table small{display:block;font-size:20px;line-height:1.35;margin-top:8px;color:var(--muted)}
 .reveal .gac4-homework-table tbody th{color:var(--teal);font-size:26px;padding-top:30px}
+
+/* Explicit concavity explanation and colour reveal after the inflection marker. */
+.reveal .gac4-concavity-layout{display:grid;grid-template-columns:1fr 560px;gap:45px;align-items:center;margin:24px 0}
+.reveal .gac4-concavity-layout svg{display:block;width:560px;height:370px;max-width:none;max-height:none;margin:0}
+.reveal .gac4-concavity-rules>div{border-left:4px solid currentColor;padding-left:24px;margin:22px 0 32px}
+.reveal .gac4-concavity-rules h3{color:inherit;font-size:31px;margin:0 0 12px}
+.reveal .gac4-concavity-rules p{font-size:28px;line-height:1.35;margin:10px 0}
+.reveal .gac4-down{color:var(--blue)}
+.reveal .gac4-up{color:var(--teal)}
+.reveal .gac4-example-curve{font-size:27px;margin:0 0 6px}
+.reveal .gac4-concavity-connection{font-size:28px;margin:15px 0}
+.reveal .gac4-concavity-key{display:flex;flex-direction:column;gap:8px;font-size:23px;margin:9px 0 0;padding-left:22px}
+.reveal .gac4-summary ul{font-size:27px;line-height:1.4;margin:20px 0 0 1.1em}
+.reveal .gac4-summary li{margin:17px 0}
+.reveal .gac4-summary .gac4-meaning{font-size:29px;font-weight:700;margin:20px 0}
+.reveal .gac4-summary h3{font-size:30px}
+.reveal .gac4-summary+.gac4-takeaway{font-size:26px;margin:25px 0}
